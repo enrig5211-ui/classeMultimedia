@@ -1,0 +1,54 @@
+<section class="controles">
+
+  <div class="control">
+
+    <h3>Tamaño</h3>
+
+    <div class="botones">
+
+      <button
+        (click)="agrandar()"
+      >
+        + Agrandar
+      </button>
+
+
+      <button
+        (click)="achicar()"
+      >
+        - Achicar
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <div class="control">
+
+    <h3>Color</h3>
+
+    <input
+      type="color"
+      [value]="color"
+      (input)="cambiarColor($event)"
+    >
+
+  </div>
+
+
+  <div class="control">
+
+    <h3>Visibilidad</h3>
+
+    <button
+      (click)="cambiarVisibilidad()"
+    >
+
+      {{ visible ? 'Ocultar' : 'Mostrar' }}
+
+    </button>
+
+  </div>
+
+</section>

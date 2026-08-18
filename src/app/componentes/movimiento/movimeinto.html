@@ -1,0 +1,28 @@
+<div
+  #area
+  class="area-movimiento"
+  (pointermove)="mover($event)"
+  (pointerup)="terminarMovimiento($event)"
+  (pointercancel)="terminarMovimiento($event)"
+>
+
+  @if (figura.visible) {
+
+    <div
+      class="circulo"
+
+      [style.width.px]="figura.size"
+      [style.height.px]="figura.size"
+
+      [style.left.px]="figura.positionX"
+      [style.top.px]="figura.positionY"
+
+      [style.backgroundColor]="figura.color"
+
+      (pointerdown)="iniciarMovimiento($event)"
+    >
+    </div>
+
+  }
+
+</div>

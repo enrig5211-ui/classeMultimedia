@@ -1,0 +1,86 @@
+.controles {
+
+  display: grid;
+
+  grid-template-columns:
+    2fr 1fr 1fr;
+
+  gap: 35px;
+
+  padding: 20px 25px;
+
+  background: #1e293b;
+
+  color: white;
+}
+
+
+.control h3 {
+
+  margin:
+    0
+    0
+    12px;
+
+  font-size: 15px;
+
+  color: #e2e8f0;
+}
+
+
+.botones {
+
+  display: flex;
+
+  gap: 10px;
+}
+
+
+button {
+
+  padding:
+    9px
+    15px;
+
+  border: 0;
+
+  border-radius: 4px;
+
+  background: #334155;
+
+  color: white;
+
+  cursor: pointer;
+}
+
+
+button:hover {
+  background: #475569;
+}
+
+
+input[type='color'] {
+
+  width: 55px;
+  height: 36px;
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+}
+
+
+@media (
+  max-width: 700px
+) {
+
+  .controles {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+}

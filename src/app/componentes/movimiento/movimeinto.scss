@@ -1,0 +1,42 @@
+.area-movimiento {
+
+  position: relative;
+
+  width: 100%;
+  height: 380px;
+
+  background: #080b10;
+
+  overflow: hidden;
+
+  border-top: 1px solid #263244;
+  border-bottom: 1px solid #263244;
+
+  touch-action: none;
+}
+
+
+.circulo {
+
+  position: absolute;
+
+  border-radius: 50%;
+
+  cursor: grab;
+
+  user-select: none;
+
+  box-shadow:
+    0 0 18px
+    rgba(255, 255, 255, 0.15);
+
+  transition:
+    width 0.15s,
+    height 0.15s,
+    background-color 0.15s;
+}
+
+
+.circulo:active {
+  cursor: grabbing;
+}
